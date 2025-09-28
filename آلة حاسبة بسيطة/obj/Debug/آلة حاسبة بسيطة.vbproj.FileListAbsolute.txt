@@ -1,0 +1,11 @@
+c:\users\zl0vi\documents\visual studio 2015\Projects\آلة حاسبة بسيطة\آلة حاسبة بسيطة\bin\Debug\آلة حاسبة بسيطة.exe.config
+c:\users\zl0vi\documents\visual studio 2015\Projects\آلة حاسبة بسيطة\آلة حاسبة بسيطة\obj\Debug\آلة حاسبة بسيطة.vbprojResolveAssemblyReference.cache
+c:\users\zl0vi\documents\visual studio 2015\Projects\آلة حاسبة بسيطة\آلة حاسبة بسيطة\obj\Debug\آلة_حاسبة_بسيطة.Form1.resources
+c:\users\zl0vi\documents\visual studio 2015\Projects\آلة حاسبة بسيطة\آلة حاسبة بسيطة\obj\Debug\آلة_حاسبة_بسيطة.Resources.resources
+c:\users\zl0vi\documents\visual studio 2015\Projects\آلة حاسبة بسيطة\آلة حاسبة بسيطة\obj\Debug\آلة حاسبة بسيطة.vbproj.GenerateResource.Cache
+c:\users\zl0vi\documents\visual studio 2015\Projects\آلة حاسبة بسيطة\آلة حاسبة بسيطة\obj\Debug\آلة حاسبة بسيطة.xml
+c:\users\zl0vi\documents\visual studio 2015\Projects\آلة حاسبة بسيطة\آلة حاسبة بسيطة\bin\Debug\آلة حاسبة بسيطة.exe
+c:\users\zl0vi\documents\visual studio 2015\Projects\آلة حاسبة بسيطة\آلة حاسبة بسيطة\bin\Debug\آلة حاسبة بسيطة.pdb
+c:\users\zl0vi\documents\visual studio 2015\Projects\آلة حاسبة بسيطة\آلة حاسبة بسيطة\bin\Debug\آلة حاسبة بسيطة.xml
+c:\users\zl0vi\documents\visual studio 2015\Projects\آلة حاسبة بسيطة\آلة حاسبة بسيطة\obj\Debug\آلة حاسبة بسيطة.exe
+c:\users\zl0vi\documents\visual studio 2015\Projects\آلة حاسبة بسيطة\آلة حاسبة بسيطة\obj\Debug\آلة حاسبة بسيطة.pdb
